@@ -6,3 +6,7 @@ Please head over to the [Issues](https://github.com/elisa-tech/railways/issues) 
 
 ## Meetings 
 We currently meet every 3rd Tuesday a month at 1 pm UTC. You can find [more information on upcoming meetings here](https://lists.elisa.tech/g/railways).
+
+## Documents
+A collection of arbitrary [documents](https://github.com/elisa-tech/railways/docs) regarding the topic of this SIG.
+
